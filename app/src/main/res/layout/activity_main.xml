@@ -1,0 +1,31 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9F6FF">
+
+    <!-- Teks sapaan -->
+    <TextView
+        android:id="@+id/tvHello"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hello Siti Alayda Azzahro!"
+        android:textSize="20sp"
+        android:textColor="#333333"
+        android:layout_centerInParent="true"/>
+
+    <!-- Tombol buka layout -->
+    <Button
+        android:id="@+id/btnOpenLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Buka Layout Praktikum #2"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#673AB7"
+        android:paddingLeft="24dp"
+        android:paddingRight="24dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="32dp"/>
+</RelativeLayout>

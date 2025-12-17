@@ -1,0 +1,20 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Gradien biru ke ungu -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#2196F3"   <!-- biru -->
+            android:endColor="#673AB7"     <!-- ungu -->
+            android:angle="270"/>
+        </shape>
+    </item>
+
+    <!-- Pola kotak grid putih transparan -->
+    <item>
+        <bitmap
+            android:src="@drawable/grid_pattern"
+            android:tileMode="repeat"/>
+    </item>
+
+</layer-list>
